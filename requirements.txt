@@ -14,7 +14,7 @@ attrs==23.2.0
     #   referencing
 backports-datetime-fromisoformat==2.0.3
     # via marshmallow
-certifi==2024.7.4
+certifi==2026.11.20
     # via signxml
 cffi==2.0.0
     # via cryptography
