@@ -25,7 +25,7 @@ cryptography==46.0.7
     #   signxml
 defusedxml==0.7.1
     # via -r requirements.in
-django==5.2.17
+django==5.2.20
     # via
     #   -r requirements.in
     #   django-filter
