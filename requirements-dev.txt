@@ -147,7 +147,7 @@ referencing==0.35.1
     # via
     #   -c requirements.txt
     #   types-jsonschema
-requests==2.32.4
+requests==2.33.0
     # via
     #   id
     #   requests-toolbelt
