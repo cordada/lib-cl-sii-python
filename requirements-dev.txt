@@ -52,7 +52,7 @@ cssselect==1.2.0
     # via types-lxml
 distlib==0.3.7
     # via virtualenv
-docutils==0.19
+docutils==0.23.1
     # via readme-renderer
 filelock==3.16.1
     # via
